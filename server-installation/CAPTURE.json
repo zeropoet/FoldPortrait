@@ -1,0 +1,17 @@
+{
+  "authority": "Installed server source/public releases; repository root retains the source baseline. Private runtime data is excluded.",
+  "captures": [
+    {
+      "source": "/opt/telos-studio/releases/root-logos-archive-20261015-r2/foldportrait",
+      "destination": "jobs",
+      "files": 4,
+      "sha256": "e40601cfbb34d53718ccf51c64cc88417326785decc18bb2efef36d6f5ba7b50"
+    },
+    {
+      "source": "/var/lib/telos-studio/foldportrait/release-208033su/public",
+      "destination": "public",
+      "files": 829,
+      "sha256": "68fe28fcecb4015ef7b3b061669c910773f7e634558d2437ea3e994bbc8b3c99"
+    }
+  ]
+}
