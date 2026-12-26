@@ -1,0 +1,40 @@
+{
+  "schema": "foldportrait-xrpl-metadata/v1",
+  "name": "FoldPortrait v10.3",
+  "description": "FoldPortrait v10.3, from the completed zero poet archive. This XRPL Witness draft preserves the PNG render, convergence hash 2cfdfa6456d25c85296f9de096b186740898601190536d14ea4283c7bbc85f3c, and render hash de15348944b1cbbac05444ddbedf2aa8e65d76f542cfe823564dec24b6ac5e7c.",
+  "image": "https://zeropoet.github.io/FoldPortrait/Output/png/foldportrait-v10.3-zero-poet-2cfdfa64.png",
+  "external_url": "https://zeropoet.github.io/FoldPortrait/#era-1/foldportrait-v10.3-zero-poet-2cfdfa64",
+  "attributes": [
+    {
+      "trait_type": "System",
+      "value": "FoldPortrait"
+    },
+    {
+      "trait_type": "Era",
+      "value": "First Era"
+    },
+    {
+      "trait_type": "Sequence",
+      "value": 34
+    },
+    {
+      "trait_type": "File SHA-256",
+      "value": "a177ed79486e6f7362e761bf57393ca52e3073cafe846f1167c091d3449e7756"
+    }
+  ],
+  "provenance": {
+    "repository": "https://github.com/zeropoet/FoldPortrait",
+    "source_file": "Output/png/foldportrait-v10.3-zero-poet-2cfdfa64.png",
+    "file_sha256": "a177ed79486e6f7362e761bf57393ca52e3073cafe846f1167c091d3449e7756"
+  },
+  "xrpl": {
+    "ledger_index": 109077680,
+    "network": "MAINNET",
+    "nftoken_id": "0000000047D6BDCD766717B67A937E83CFEF22B1760537E37168E69F06441464",
+    "transaction_hash": "6E82C7472B7E53CB42FAED6CBFED060E621A2948C622CA4A6828A4A9A0DE7208",
+    "transaction_result": "tesSUCCESS",
+    "transaction_type": "NFTokenMint",
+    "validated": true,
+    "witness_wallet": "rfYiNfgLefTAZGfEyun1EjG68mTtC75vDe"
+  }
+}
